@@ -1,0 +1,213 @@
+/* ===== CONFIGURAÇÃO GERAL ===== */
+
+* {s
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f7fb;
+    color: #26384a;
+    line-height: 1.6;
+}
+
+section {
+    padding: 50px 8%;
+}
+
+h1,
+h2,
+h3 {
+    color: #103d68;
+}
+
+p {
+    margin-top: 10px;
+}
+
+/* ===== MENU ===== */
+
+header {
+    background: #103d68;
+    padding: 20px;
+}
+
+.menu {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.menu a:hover {
+    color: #78c8ff;
+}
+
+/* ===== INÍCIO ===== */
+
+.hero {
+    background: #dceeff;
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.hero h1 {
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    max-width: 700px;
+    margin: 15px auto;
+}
+
+.btn {
+    display: inline-block;
+    background: #1266ad;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 6px;
+    text-decoration: none;
+    margin: 10px;
+}
+
+.btn:hover {
+    background: #083d70;
+}
+
+/* ===== HABILIDADES E MERCADO ===== */
+
+.secao {
+    text-align: center;
+}
+
+.grid-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    border-top: 5px solid #1976c9;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+    text-align: left;
+}
+
+.card h3 {
+    margin-bottom: 10px;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+    transition: 0.3s;
+}
+
+/* ===== TIPOS DE ENTREGAS ===== */
+
+.card-servico {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    margin: 25px auto;
+    max-width: 900px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+    border-left: 5px solid #1976c9;
+}
+
+.card-servico img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.card-servico h2 {
+    margin-top: 15px;
+}
+
+.card-servico h3 {
+    margin-top: 15px;
+}
+
+.card-servico ul {
+    padding-left: 25px;
+}
+
+/* ===== MATERIAIS E E-BOOK ===== */
+
+.secao-destaque {
+    background: #e1efff;
+    text-align: center;
+}
+
+.secao-destaque .card {
+    max-width: 650px;
+    margin: 25px auto;
+    text-align: center;
+}
+
+/* ===== SOBRE O PROJETO ===== */
+
+.sobre {
+    background: white;
+    text-align: center;
+}
+
+/* ===== REDES SOCIAIS ===== */
+
+.redes {
+    background: #dceeff;
+    text-align: center;
+}
+
+.redes a {
+    display: inline-block;
+    color: #07549a;
+    font-weight: bold;
+    text-decoration: none;
+    margin: 10px;
+}
+
+/* ===== RODAPÉ ===== */
+
+.rodape {
+    background: #103d68;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+/* ===== CELULAR ===== */
+
+@media (max-width: 600px) {
+
+    section {
+        padding: 35px 18px;
+    }
+
+    .hero h1 {
+        font-size: 27px;
+    }
+
+    .menu {
+        flex-direction: column;
+        align-items: center;
+        gap: 12px;
+    }
+
+    .card-servico img {
+        height: 190px;
+    }
+}
