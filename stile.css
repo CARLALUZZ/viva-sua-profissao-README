@@ -210,4 +210,26 @@ header {
     .card-servico img {
         height: 190px;
     }
+}/* Regra geral para nenhuma imagem estourar a tela no celular */
+img {
+    max-width: 100%;
+    display: block;
+}
+
+/* Tamanho padrão para as fotos dos cards de serviço */
+.card-servico img {
+    width: 100%;             /* Ocupa toda a largura do card */
+    max-width: 600px;        /* Limita o tamanho no computador para não ficar gigante */
+    height: 250px;           /* Altura padrão fixa no computador */
+    object-fit: cover;       /* Corta as bordas sem esticar ou amassar a foto */
+    object-position: center; /* Centraliza o foco da imagem */
+    border-radius: 8px;      /* Arredonda os cantos */
+    margin: 0 auto 15px auto;/* Centraliza a imagem e dá espaço abaixo dela */
+}
+
+/* Ajuste automático para telas de celular */
+@media (max-width: 600px) {
+    .card-servico img {
+        height: 180px;       /* Altura menor e proporcional no celular */
+    }
 }

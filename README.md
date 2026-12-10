@@ -117,7 +117,7 @@
         <!-- ENTREGA DE ALIMENTOS -->
         <div class="card-servico">
 
-            <img src="imagem 1.jpg" alt="Entrega de alimentos">
+            <img src="IMAGEM1.jpeg" alt="Entrega de alimentos">
 
             <h2>1. Entrega de Alimentos</h2>
 
@@ -141,7 +141,7 @@
         <!-- ENTREGA DE MERCADORIAS -->
         <div class="card-servico">
 
-            <img src="imagem 2.jpg" alt="Entrega de mercadorias">
+            <img src="IMAGEM2.jpeg" alt="Entrega de mercadorias">
 
             <h2>2. Entrega de Mercadorias</h2>
 
@@ -165,7 +165,7 @@
         <!-- ENTREGA DE FARMÁCIA -->
         <div class="card-servico">
 
-            <img src="imagem medicamento.jpg" alt="Entrega de farmácia">
+            <img src="IMAGEM3.jpeg" alt="Entrega de farmácia">
 
             <h2>3. Entrega de Farmácia</h2>
 
@@ -190,7 +190,7 @@
         <!-- ENTREGA DE DOCUMENTOS -->
         <div class="card-servico">
 
-           <img src="imagem documentos.jpg"  alt="Entrega de documentos">
+           <img src="IMAGEM4.jpeg"  alt="Entrega de documentos">
 
             <h2>4. Entrega de Documentos</h2>
 
@@ -214,7 +214,7 @@
         <!-- ENTREGA DE MERCADO -->
         <div class="card-servico">
 
-            <img src="imagem de mercadorias.jpg"  alt="Entrega de compras de mercado">
+            <img src="IMAGEM5.jpeg"  alt="Entrega de compras de mercado">
 
             <h2>5. Entrega de Compras de Mercado</h2>
 
@@ -239,7 +239,7 @@ os,
         <!-- UBER MOTO -->
         <div class="card-servico">
 
-            <img src="istockphoto-1253498876-1024x1024.jpg" alt="Uber Moto">
+            <img src="IMAGEM6.jpeg" alt="Uber Moto">
 
             <h2>6. Uber Moto</h2>
 
