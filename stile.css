@@ -1,4 +1,4 @@
-/* ===== CONFIGURAÇÃO GERAL ===== */
+/* ===== CONFIGURAÇÃO GERAL ===== *
 
 * {
     s margin: 0;
@@ -44,6 +44,14 @@ header {
 .menu a {
     color: white;
     text-decoration: none;
+    .imagem-landing {
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+    display: block;
+    margin: 0 auto 25px;
+    border-radius: 12px;
+}
     font-weight: bold;
 }
 
