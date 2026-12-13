@@ -305,3 +305,149 @@ img {
     font-weight: bold;
     color: #163b68;
 }
+/* LANDING PAGE */
+
+.landing-page {
+    background-color: #eaf2fb;
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.landing-conteudo {
+    max-width: 600px;
+    margin: auto;
+    background-color: white;
+    padding: 30px;
+    border-radius: 12px;
+}
+
+.landing-conteudo h2 {
+    color: #163b68;
+    font-size: 27px;
+    margin-bottom: 15px;
+}
+
+.landing-conteudo h3 {
+    color: #245b91;
+    margin-top: 25px;
+}
+
+.landing-conteudo p {
+    color: #444;
+    line-height: 1.6;
+}
+
+.landing-conteudo form {
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.landing-conteudo label {
+    font-weight: bold;
+    color: #163b68;
+}
+
+.landing-conteudo input {
+    padding: 13px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+.landing-conteudo button {
+    background-color: #163b68;
+    color: white;
+    padding: 14px;
+    border: none;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.landing-conteudo button:hover {
+    background-color: #245b91;
+}
+
+.landing-final {
+    margin-top: 25px;
+    font-weight: bold;
+    color: #163b68;
+}
+
+/* LANDING PAGE */
+
+.landing-page {
+    background-color: #eaf2fb;
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.landing-conteudo {
+    max-width: 600px;
+    margin: auto;
+    background-color: white;
+    padding: 30px;
+    border-radius: 12px;
+}
+
+.landing-conteudo h2 {
+    color: #163b68;
+    font-size: 27px;
+    margin-bottom: 15px;
+}
+
+.landing-conteudo h3 {
+    color: #245b91;
+    margin-top: 25px;
+}
+
+.landing-conteudo p {
+    color: #444;
+    line-height: 1.6;
+}
+
+.landing-conteudo form {
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.landing-conteudo label {
+    font-weight: bold;
+    color: #163b68;
+}
+
+.landing-conteudo input {
+    padding: 13px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+.landing-conteudo button {
+    background-color: #163b68;
+    color: white;
+    padding: 14px;
+    border: none;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.landing-conteudo button:hover {
+    background-color: #245b91;
+}
+
+.landing-final {
+    margin-top: 25px;
+    font-weight: bold;
+    color: #163b68;
+}
+
