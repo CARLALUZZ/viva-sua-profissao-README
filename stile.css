@@ -1,481 +1,405 @@
-/* ===== CONFIGURAÇÃO GERAL ===
+
+/* CONFIGURAÇÃO GERAL */
 
 * {
-    s margin: 0;
+    margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 
+html {
+    scroll-behavior: smooth;
+}
+
 body {
-    font-family: Arial, sans-serif;
-    background: #f4f7fb;
-    color: #26384a;
-    line-height: 1.6;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f7faff;
+    color: #344054;
+    line-height: 1.7;
 }
 
-section {
-    padding: 50px 8%;
-}
-
-h1,
-h2,
-h3 {
-    color: #103d68;
-}
-
-p {
-    margin-top: 10px;
-}
-
-/* ===== MENU ===== */
+/* MENU */
 
 header {
-    background: #103d68;
-    padding: 20px;
+    background-color: #ffffff;
+    padding: 18px 5%;
+    border-bottom: 1px solid #e5edf5;
 }
 
 .menu {
     display: flex;
     justify-content: center;
+    align-items: center;
     flex-wrap: wrap;
     gap: 25px;
 }
 
 .menu a {
-    color: white;
+    color: #315b87;
     text-decoration: none;
-    .imagem-landing {
-    width: 100%;
-    max-width: 500px;
-    height: auto;
-    display: block;
-    margin: 0 auto 25px;
-    border-radius: 12px;
-}
-    font-weight: bold;
-}
-
-.menu a:hover {
-    color: #78c8ff;
-}
-
-/* ===== INÍCIO ===== */
-
-.hero {
-    background: #dceeff;
-    text-align: center;
-    padding: 80px 20px;
-}
-
-.hero h1 {
-    font-size: 36px;
-    margin-bottom: 15px;
-}
-
-.hero p {
-    max-width: 700px;
-    margin: 15px auto;
-}
-
-.btn {
-    display: inline-block;
-    background: #1266ad;
-    color: white;
-    padding: 12px 25px;
-    border-radius: 6px;
-    text-decoration: none;
-    margin: 10px;
-}
-
-.btn:hover {
-    background: #083d70;
-}
-
-/* ===== HABILIDADES E MERCADO ===== */
-
-.secao {
-    text-align: center;
-}
-
-.grid-cards {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
-    gap: 25px;
-    margin-top: 30px;
-}
-
-.card {
-    background: white;
-    padding: 25px;
-    border-radius: 12px;
-    border-top: 5px solid #1976c9;
-    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
-    text-align: left;
-}
-
-.card h3 {
-    margin-bottom: 10px;
-}
-
-.card:hover {
-    transform: translateY(-4px);
+    font-size: 14px;
+    font-weight: 600;
     transition: 0.3s;
 }
 
-/* ===== TIPOS DE ENTREGAS ===== */
+.menu a:hover {
+    color: #1683c7;
+}
+
+/* INÍCIO */
+
+.hero {
+    background: linear-gradient(135deg, #eaf4ff, #dcecff);
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.hero h1 {
+    color: #214f7d;
+    font-size: 38px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    max-width: 650px;
+    margin: 10px auto;
+    color: #52677d;
+    font-size: 17px;
+}
+
+/* BOTÕES */
+
+.btn {
+    display: inline-block;
+    background-color: #347bb5;
+    color: white;
+    text-decoration: none;
+    padding: 12px 24px;
+    border-radius: 7px;
+    margin: 15px 8px 0;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background-color: #245d8d;
+}
+
+/* SEÇÕES GERAIS */
+
+.secao,
+.secao-destaque,
+.sobre,
+.redes,
+.seguranca {
+    padding: 75px 7%;
+    text-align: center;
+}
+
+.secao h2,
+.secao-destaque h2,
+.sobre h2,
+.redes h2,
+.seguranca h2 {
+    color: #285982;
+    font-size: 29px;
+    margin-bottom: 20px;
+}
+
+.secao > p,
+.seguranca-intro {
+    max-width: 750px;
+    margin: 0 auto 30px;
+    color: #66788a;
+}
+
+/* CARTÕES DE HABILIDADES */
+
+.grid-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 22px;
+    max-width: 1100px;
+    margin: 35px auto 0;
+}
+
+.card {
+    background-color: #ffffff;
+    padding: 28px;
+    border-radius: 12px;
+    border: 1px solid #e5edf5;
+    box-shadow: 0 4px 15px rgba(40, 89, 130, 0.06);
+}
+
+.card h3 {
+    color: #315f89;
+    margin-bottom: 12px;
+}
+
+/* TIPOS DE ENTREGAS */
 
 .card-servico {
-    background: white;
-    padding: 25px;
+    background-color: #ffffff;
+    max-width: 850px;
+    margin: 30px auto;
+    padding: 28px;
     border-radius: 12px;
-    margin: 25px auto;
-    max-width: 900px;
-    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
-    border-left: 5px solid #1976c9;
+    border: 1px solid #e5edf5;
+    box-shadow: 0 4px 15px rgba(40, 89, 130, 0.06);
+    text-align: left;
 }
 
 .card-servico img {
+    display: block;
     width: 100%;
-    height: 250px;
+    max-height: 330px;
     object-fit: cover;
-    border-radius: 8px;
+    border-radius: 9px;
+    margin-bottom: 20px;
 }
 
-.card-servico h2 {
-    margin-top: 15px;
-}
-
+.card-servico h2,
 .card-servico h3 {
-    margin-top: 15px;
+    color: #315f89;
+    margin: 12px 0;
+}
+
+.card-servico p {
+    margin-bottom: 12px;
 }
 
 .card-servico ul {
     padding-left: 25px;
+    margin-bottom: 15px;
 }
 
-/* ===== MATERIAIS E E-BOOK ===== */
+/* E-BOOK */
 
 .secao-destaque {
-    background: #e1efff;
-    text-align: center;
+    background-color: #edf5fc;
 }
 
 .secao-destaque .card {
     max-width: 650px;
-    margin: 25px auto;
-    text-align: center;
+    margin: 30px auto;
 }
 
-/* ===== SOBRE O PROJETO ===== */
+/* SEGURANÇA */
+
+.seguranca {
+    background-color: #ffffff;
+}
+
+.dicas-seguranca {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 20px;
+    max-width: 1100px;
+    margin: 35px auto 0;
+}
+
+.dica {
+    background-color: #f3f8fd;
+    padding: 25px;
+    border-radius: 10px;
+    border: 1px solid #e3edf6;
+    text-align: left;
+}
+
+.dica h3 {
+    color: #315f89;
+    margin-bottom: 10px;
+}
+
+/* SOBRE */
 
 .sobre {
-    background: white;
-    text-align: center;
+    background-color: #edf5fc;
 }
 
-/* ===== REDES SOCIAIS ===== */
+.sobre p {
+    max-width: 750px;
+    margin: 12px auto;
+}
+
+/* REDES SOCIAIS */
 
 .redes {
-    background: #dceeff;
-    text-align: center;
+    background-color: #ffffff;
 }
 
 .redes a {
     display: inline-block;
-    color: #07549a;
-    font-weight: bold;
+    color: #347bb5;
     text-decoration: none;
     margin: 10px;
+    font-weight: 600;
 }
 
-/* ===== RODAPÉ ===== */
-
-.rodape {
-    background: #103d68;
-    color: white;
-    text-align: center;
-    padding: 25px;
+.redes a:hover {
+    color: #214f7d;
 }
 
-/* ===== CELULAR ===== */
-
-@media (max-width: 600px) {
-
-    section {
-        padding: 35px 18px;
-    }
-
-    .hero h1 {
-        font-size: 27px;
-    }
-
-    .menu {
-        flex-direction: column;
-        align-items: center;
-        gap: 12px;
-    }
-
-    .card-servico img {
-        height: 190px;
-    }
-}/* Regra geral para nenhuma imagem estourar a tela no celular */
-img {
-    max-width: 100%;
-    display: block;
-}
-
-/* Tamanho padrão para as fotos dos cards de serviço */
-.card-servico img {
-    width: 100%;             /* Ocupa toda a largura do card */
-    max-width: 600px;        /* Limita o tamanho no computador para não ficar gigante */
-    height: 250px;           /* Altura padrão fixa no computador */
-    object-fit: cover;       /* Corta as bordas sem esticar ou amassar a foto */
-    object-position: center; /* Centraliza o foco da imagem */
-    border-radius: 8px;      /* Arredonda os cantos */
-    margin: 0 auto 15px auto;/* Centraliza a imagem e dá espaço abaixo dela */
-}
-
-/* Ajuste automático para telas de celular */
-@media (max-width: 600px) {
-    .card-servico img {
-        height: 180px;       /* Altura menor e proporcional no celular */
-    }
-}
 /* LANDING PAGE */
 
 .landing-page {
-    background: #edf3fa;
-    padding: 55px 20px;
+    background-color: #eaf3fb;
+    padding: 65px 20px;
     text-align: center;
 }
 
-.landing-conteudo {
-    max-width: 540px;
-    margin: 0 auto;
-    padding: 35px 30px;
-    background: #ffffff;
-    border-radius: 18px;
-    box-shadow: 0 5px 20px rgba(22, 59, 104, 0.08);
-}
-
-/* IMAGEM DO MOTOQUEIRO */
-
 .imagem-landing {
+    display: block;
     width: 100%;
     max-width: 460px;
     height: auto;
-    display: block;
-    margin: 0 auto 28px;
-    border-radius: 14px;
+    margin: 0 auto 30px;
+    border-radius: 12px;
 }
 
-/* TÍTULOS */
-
-.landing-conteudo h2 {
-    color: #163b68;
-    font-size: 25px;
-    line-height: 1.35;
-    font-weight: 600;
-    margin-bottom: 15px;
+.landing-page h2 {
+    color: #285982;
+    max-width: 750px;
+    margin: 0 auto 18px;
+    font-size: 30px;
 }
 
-.landing-conteudo h3 {
-    color: #245b91;
-    font-size: 20px;
-    font-weight: 500;
-    margin-top: 25px;
+.landing-page h3 {
+    color: #347bb5;
+    margin: 22px 0 10px;
 }
 
-.landing-conteudo p {
-    color: #555;
-    font-size: 15px;
-    line-height: 1.7;
+.landing-page p {
+    max-width: 650px;
+    margin: 12px auto;
 }
 
-/* FORMULÁRIO */
-
-.landing-conteudo form {
-    display: flex;
-    flex-direction: column;
+.landing-page form {
+    background-color: #ffffff;
+    max-width: 480px;
+    margin: 30px auto;
+    padding: 30px;
+    border-radius: 12px;
     text-align: left;
-    gap: 12px;
-    margin-top: 25px;
+    box-shadow: 0 4px 15px rgba(40, 89, 130, 0.07);
 }
 
-.landing-conteudo label {
-    color: #24466d;
-    font-size: 14px;
+.landing-page label {
+    display: block;
+    margin: 12px 0 5px;
+    color: #344054;
     font-weight: 600;
 }
 
-.landing-conteudo input {
+.landing-page input {
     width: 100%;
-    box-sizing: border-box;
-    padding: 13px 15px;
-    border: 1px solid #d7e0eb;
-    border-radius: 9px;
+    padding: 12px;
+    border: 1px solid #d5e0eb;
+    border-radius: 6px;
     font-size: 15px;
-    background: #fbfcfe;
-    outline: none;
 }
 
-.landing-conteudo input:focus {
-    border-color: #5485bb;
+.landing-page input:focus {
+    outline: 2px solid #b7d9f5;
+    border-color: #347bb5;
 }
 
-/* BOTÃO */
-
-.landing-conteudo button {
-    background: #245b91;
+.landing-page button {
+    width: 100%;
+    background-color: #347bb5;
     color: #ffffff;
-    padding: 15px;
     border: none;
-    border-radius: 9px;
-    font-size: 14px;
+    border-radius: 7px;
+    padding: 14px;
+    margin-top: 22px;
+    font-size: 15px;
     font-weight: 600;
     cursor: pointer;
-    margin-top: 12px;
-    transition: background 0.3s;
 }
 
-.landing-conteudo button:hover {
-    background: #163b68;
+.landing-page button:hover {
+    background-color: #245d8d;
 }
 
 .landing-final {
-    margin-top: 25px;
+    color: #52677d;
     font-weight: 600;
-    color: #245b91;
-    line-height: 1.6;
 }
 
-/* AJUSTE PARA CELULAR */
+/* RODAPÉ */
+
+.rodape {
+    background-color: #244d70;
+    color: #ffffff;
+    text-align: center;
+    padding: 28px 15px;
+}
+
+.rodape p {
+    margin: 5px;
+    font-size: 14px;
+}
+
+/* CELULAR */
 
 @media (max-width: 600px) {
+
+    header {
+        padding: 15px;
+    }
+
+    .menu {
+        gap: 12px 18px;
+    }
+
+    .menu a {
+        font-size: 13px;
+    }
+
+    .hero {
+        padding: 65px 18px;
+    }
+
+    .hero h1 {
+        font-size: 28px;
+    }
+
+    .hero p {
+        font-size: 15px;
+    }
+
+    .secao,
+    .secao-destaque,
+    .sobre,
+    .redes,
+    .seguranca {
+        padding: 50px 18px;
+    }
+
+    .secao h2,
+    .secao-destaque h2,
+    .sobre h2,
+    .redes h2,
+    .seguranca h2 {
+        font-size: 24px;
+    }
+
+    .card-servico {
+        padding: 18px;
+    }
+
     .landing-page {
-        padding: 35px 15px;
+        padding: 45px 18px;
     }
 
-    .landing-conteudo {
-        padding: 25px 18px;
+    .landing-page h2 {
+        font-size: 24px;
     }
 
-    .landing-conteudo h2 {
-        font-size: 22px;
+    .landing-page form {
+        padding: 22px;
     }
 
-    .imagem-landing {
-        margin-bottom: 22px;
-    }
-}
-
-/* SEÇÃO DE SEGURANÇA */
-
-.seguranca {
-    background-color: #f3f7fc;
-    padding: 50px 20px;
-    text-align: center;
-}
-
-.seguranca h2 {
-    color: #163b68;
-    font-size: 26px;
-    margin-bottom: 15px;
-}
-
-.seguranca-intro {
-    max-width: 650px;
-    margin: 0 auto 30px;
-    color: #555;
-    line-height: 1.7;
-}
-
-.dicas-seguranca {
-    max-width: 950px;
-    margin: auto;
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 18px;
-}
-
-.dica {
-    background: white;
-    padding: 22px;
-    border-radius: 12px;
-    box-shadow: 0 3px 12px rgba(22, 59, 104, 0.06);
-    text-align: left;
-}
-
-.dica h3 {
-    color: #245b91;
-    font-size: 17px;
-    margin-bottom: 10px;
-}
-
-.dica p {
-    color: #555;
-    font-size: 14px;
-    line-height: 1.6;
-}
-
-@media (max-width: 700px) {
-    .dicas-seguranca {
-        grid-template-columns: 1fr;
-    }
-}
-/* SEÇÃO DE SEGURANÇA */
-
-.seguranca {
-    background-color: #f3f7fc;
-    padding: 50px 20px;
-    text-align: center;
-}
-
-.seguranca h2 {
-    color: #163b68;
-    font-size: 26px;
-    margin-bottom: 15px;
-}
-
-.seguranca-intro {
-    max-width: 650px;
-    margin: 0 auto 30px;
-    color: #555;
-    line-height: 1.7;
-}
-
-.dicas-seguranca {
-    max-width: 950px;
-    margin: auto;
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 18px;
-}
-
-.dica {
-    background: white;
-    padding: 22px;
-    border-radius: 12px;
-    box-shadow: 0 3px 12px rgba(22, 59, 104, 0.06);
-    text-align: left;
-}
-
-.dica h3 {
-    color: #245b91;
-    font-size: 17px;
-    margin-bottom: 10px;
-}
-
-.dica p {
-    color: #555;
-    font-size: 14px;
-    line-height: 1.6;
-}
-
-@media (max-width: 700px) {
-    .dicas-seguranca {
-        grid-template-columns: 1fr;
-    }
 }
 
   
