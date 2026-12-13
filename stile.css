@@ -449,5 +449,12 @@ img {
     margin-top: 25px;
     font-weight: bold;
     color: #163b68;
+}.imagem-landing {
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+    display: block;
+    margin: 0 auto 25px;
+    border-radius: 12px;
 }
 
