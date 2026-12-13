@@ -1,4 +1,4 @@
-/* ===== CONFIGURAÇÃO GERAL ===== 
+/* ===== CONFIGURAÇÃO GERAL =====
 
 * {
     s margin: 0;
@@ -366,6 +366,61 @@ img {
 
     .imagem-landing {
         margin-bottom: 22px;
+    }
+}
+
+/* SEÇÃO DE SEGURANÇA */
+
+.seguranca {
+    background-color: #f3f7fc;
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.seguranca h2 {
+    color: #163b68;
+    font-size: 26px;
+    margin-bottom: 15px;
+}
+
+.seguranca-intro {
+    max-width: 650px;
+    margin: 0 auto 30px;
+    color: #555;
+    line-height: 1.7;
+}
+
+.dicas-seguranca {
+    max-width: 950px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+}
+
+.dica {
+    background: white;
+    padding: 22px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(22, 59, 104, 0.06);
+    text-align: left;
+}
+
+.dica h3 {
+    color: #245b91;
+    font-size: 17px;
+    margin-bottom: 10px;
+}
+
+.dica p {
+    color: #555;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+@media (max-width: 700px) {
+    .dicas-seguranca {
+        grid-template-columns: 1fr;
     }
 }
 
