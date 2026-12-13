@@ -1,4 +1,4 @@
-/* ===== CONFIGURAÇÃO GERAL ===== *
+/* ===== CONFIGURAÇÃO GERAL ===== 
 
 * {
     s margin: 0;
@@ -244,225 +244,129 @@ img {
 /* LANDING PAGE */
 
 .landing-page {
-    background-color: #eaf2fb;
-    padding: 50px 20px;
+    background: #edf3fa;
+    padding: 55px 20px;
     text-align: center;
 }
 
 .landing-conteudo {
-    max-width: 600px;
-    margin: auto;
-    background-color: white;
-    padding: 30px;
-    border-radius: 12px;
+    max-width: 540px;
+    margin: 0 auto;
+    padding: 35px 30px;
+    background: #ffffff;
+    border-radius: 18px;
+    box-shadow: 0 5px 20px rgba(22, 59, 104, 0.08);
 }
 
-.landing-conteudo h2 {
-    color: #163b68;
-    font-size: 27px;
-    margin-bottom: 15px;
-}
+/* IMAGEM DO MOTOQUEIRO */
 
-.landing-conteudo h3 {
-    color: #245b91;
-    margin-top: 25px;
-}
-
-.landing-conteudo p {
-    color: #444;
-    line-height: 1.6;
-}
-
-.landing-conteudo form {
-    display: flex;
-    flex-direction: column;
-    text-align: left;
-    gap: 10px;
-    margin-top: 20px;
-}
-
-.landing-conteudo label {
-    font-weight: bold;
-    color: #163b68;
-}
-
-.landing-conteudo input {
-    padding: 13px;
-    border: 1px solid #ccc;
-    border-radius: 6px;
-    font-size: 15px;
-}
-
-.landing-conteudo button {
-    background-color: #163b68;
-    color: white;
-    padding: 14px;
-    border: none;
-    border-radius: 6px;
-    font-weight: bold;
-    cursor: pointer;
-    margin-top: 10px;
-}
-
-.landing-conteudo button:hover {
-    background-color: #245b91;
-}
-
-.landing-final {
-    margin-top: 25px;
-    font-weight: bold;
-    color: #163b68;
-}
-/* LANDING PAGE */
-
-.landing-page {
-    background-color: #eaf2fb;
-    padding: 50px 20px;
-    text-align: center;
-}
-
-.landing-conteudo {
-    max-width: 600px;
-    margin: auto;
-    background-color: white;
-    padding: 30px;
-    border-radius: 12px;
-}
-
-.landing-conteudo h2 {
-    color: #163b68;
-    font-size: 27px;
-    margin-bottom: 15px;
-}
-
-.landing-conteudo h3 {
-    color: #245b91;
-    margin-top: 25px;
-}
-
-.landing-conteudo p {
-    color: #444;
-    line-height: 1.6;
-}
-
-.landing-conteudo form {
-    display: flex;
-    flex-direction: column;
-    text-align: left;
-    gap: 10px;
-    margin-top: 20px;
-}
-
-.landing-conteudo label {
-    font-weight: bold;
-    color: #163b68;
-}
-
-.landing-conteudo input {
-    padding: 13px;
-    border: 1px solid #ccc;
-    border-radius: 6px;
-    font-size: 15px;
-}
-
-.landing-conteudo button {
-    background-color: #163b68;
-    color: white;
-    padding: 14px;
-    border: none;
-    border-radius: 6px;
-    font-weight: bold;
-    cursor: pointer;
-    margin-top: 10px;
-}
-
-.landing-conteudo button:hover {
-    background-color: #245b91;
-}
-
-.landing-final {
-    margin-top: 25px;
-    font-weight: bold;
-    color: #163b68;
-}
-
-/* LANDING PAGE */
-
-.landing-page {
-    background-color: #eaf2fb;
-    padding: 50px 20px;
-    text-align: center;
-}
-
-.landing-conteudo {
-    max-width: 600px;
-    margin: auto;
-    background-color: white;
-    padding: 30px;
-    border-radius: 12px;
-}
-
-.landing-conteudo h2 {
-    color: #163b68;
-    font-size: 27px;
-    margin-bottom: 15px;
-}
-
-.landing-conteudo h3 {
-    color: #245b91;
-    margin-top: 25px;
-}
-
-.landing-conteudo p {
-    color: #444;
-    line-height: 1.6;
-}
-
-.landing-conteudo form {
-    display: flex;
-    flex-direction: column;
-    text-align: left;
-    gap: 10px;
-    margin-top: 20px;
-}
-
-.landing-conteudo label {
-    font-weight: bold;
-    color: #163b68;
-}
-
-.landing-conteudo input {
-    padding: 13px;
-    border: 1px solid #ccc;
-    border-radius: 6px;
-    font-size: 15px;
-}
-
-.landing-conteudo button {
-    background-color: #163b68;
-    color: white;
-    padding: 14px;
-    border: none;
-    border-radius: 6px;
-    font-weight: bold;
-    cursor: pointer;
-    margin-top: 10px;
-}
-
-.landing-conteudo button:hover {
-    background-color: #245b91;
-}
-
-.landing-final {
-    margin-top: 25px;
-    font-weight: bold;
-    color: #163b68;
-}.imagem-landing {
+.imagem-landing {
     width: 100%;
-    max-width: 500px;
+    max-width: 460px;
     height: auto;
     display: block;
-    margin: 0 auto 25px;
-    border-radius: 12px;
+    margin: 0 auto 28px;
+    border-radius: 14px;
 }
 
+/* TÍTULOS */
+
+.landing-conteudo h2 {
+    color: #163b68;
+    font-size: 25px;
+    line-height: 1.35;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+.landing-conteudo h3 {
+    color: #245b91;
+    font-size: 20px;
+    font-weight: 500;
+    margin-top: 25px;
+}
+
+.landing-conteudo p {
+    color: #555;
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+/* FORMULÁRIO */
+
+.landing-conteudo form {
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+    gap: 12px;
+    margin-top: 25px;
+}
+
+.landing-conteudo label {
+    color: #24466d;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.landing-conteudo input {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 13px 15px;
+    border: 1px solid #d7e0eb;
+    border-radius: 9px;
+    font-size: 15px;
+    background: #fbfcfe;
+    outline: none;
+}
+
+.landing-conteudo input:focus {
+    border-color: #5485bb;
+}
+
+/* BOTÃO */
+
+.landing-conteudo button {
+    background: #245b91;
+    color: #ffffff;
+    padding: 15px;
+    border: none;
+    border-radius: 9px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    margin-top: 12px;
+    transition: background 0.3s;
+}
+
+.landing-conteudo button:hover {
+    background: #163b68;
+}
+
+.landing-final {
+    margin-top: 25px;
+    font-weight: 600;
+    color: #245b91;
+    line-height: 1.6;
+}
+
+/* AJUSTE PARA CELULAR */
+
+@media (max-width: 600px) {
+    .landing-page {
+        padding: 35px 15px;
+    }
+
+    .landing-conteudo {
+        padding: 25px 18px;
+    }
+
+    .landing-conteudo h2 {
+        font-size: 22px;
+    }
+
+    .imagem-landing {
+        margin-bottom: 22px;
+    }
+}
+
+  
