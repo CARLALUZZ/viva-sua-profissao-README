@@ -1,405 +1,43 @@
 
-/* CONFIGURAÇÃO GERAL */
+/* GUIA DE SEGURANÇA DENTRO DO E-BOOK */
 
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
+.ebook-seguranca {
+    margin-top: 25px;
 }
 
-html {
-    scroll-behavior: smooth;
+.ebook-seguranca summary {
+    display: block;
+    cursor: pointer;
+    text-align: center;
+    list-style: none;
 }
 
-body {
-    font-family: Arial, Helvetica, sans-serif;
-    background-color: #f7faff;
-    color: #344054;
+.ebook-seguranca summary::-webkit-details-marker {
+    display: none;
+}
+
+.conteudo-guia {
+    background: #f4f7fc;
+    padding: 25px;
+    margin-top: 20px;
+    border-radius: 12px;
+    text-align: left;
     line-height: 1.7;
 }
 
-/* MENU */
-
-header {
-    background-color: #ffffff;
-    padding: 18px 5%;
-    border-bottom: 1px solid #e5edf5;
+.conteudo-guia h2 {
+    color: #174b80;
 }
 
-.menu {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 25px;
-}
-
-.menu a {
-    color: #315b87;
-    text-decoration: none;
-    font-size: 14px;
-    font-weight: 600;
-    transition: 0.3s;
-}
-
-.menu a:hover {
-    color: #1683c7;
-}
-
-/* INÍCIO */
-
-.hero {
-    background: linear-gradient(135deg, #eaf4ff, #dcecff);
-    text-align: center;
-    padding: 100px 20px;
-}
-
-.hero h1 {
-    color: #214f7d;
-    font-size: 38px;
-    margin-bottom: 20px;
-}
-
-.hero p {
-    max-width: 650px;
-    margin: 10px auto;
-    color: #52677d;
-    font-size: 17px;
-}
-
-/* BOTÕES */
-
-.btn {
-    display: inline-block;
-    background-color: #347bb5;
-    color: white;
-    text-decoration: none;
-    padding: 12px 24px;
-    border-radius: 7px;
-    margin: 15px 8px 0;
-    font-weight: 600;
-    transition: 0.3s;
-}
-
-.btn:hover {
-    background-color: #245d8d;
-}
-
-/* SEÇÕES GERAIS */
-
-.secao,
-.secao-destaque,
-.sobre,
-.redes,
-.seguranca {
-    padding: 75px 7%;
-    text-align: center;
-}
-
-.secao h2,
-.secao-destaque h2,
-.sobre h2,
-.redes h2,
-.seguranca h2 {
-    color: #285982;
-    font-size: 29px;
-    margin-bottom: 20px;
-}
-
-.secao > p,
-.seguranca-intro {
-    max-width: 750px;
-    margin: 0 auto 30px;
-    color: #66788a;
-}
-
-/* CARTÕES DE HABILIDADES */
-
-.grid-cards {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-    gap: 22px;
-    max-width: 1100px;
-    margin: 35px auto 0;
-}
-
-.card {
-    background-color: #ffffff;
-    padding: 28px;
-    border-radius: 12px;
-    border: 1px solid #e5edf5;
-    box-shadow: 0 4px 15px rgba(40, 89, 130, 0.06);
-}
-
-.card h3 {
-    color: #315f89;
-    margin-bottom: 12px;
-}
-
-/* TIPOS DE ENTREGAS */
-
-.card-servico {
-    background-color: #ffffff;
-    max-width: 850px;
-    margin: 30px auto;
-    padding: 28px;
-    border-radius: 12px;
-    border: 1px solid #e5edf5;
-    box-shadow: 0 4px 15px rgba(40, 89, 130, 0.06);
-    text-align: left;
-}
-
-.card-servico img {
-    display: block;
-    width: 100%;
-    max-height: 330px;
-    object-fit: cover;
-    border-radius: 9px;
-    margin-bottom: 20px;
-}
-
-.card-servico h2,
-.card-servico h3 {
-    color: #315f89;
-    margin: 12px 0;
-}
-
-.card-servico p {
-    margin-bottom: 12px;
-}
-
-.card-servico ul {
-    padding-left: 25px;
-    margin-bottom: 15px;
-}
-
-/* E-BOOK */
-
-.secao-destaque {
-    background-color: #edf5fc;
-}
-
-.secao-destaque .card {
-    max-width: 650px;
-    margin: 30px auto;
-}
-
-/* SEGURANÇA */
-
-.seguranca {
-    background-color: #ffffff;
-}
-
-.dicas-seguranca {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
-    gap: 20px;
-    max-width: 1100px;
-    margin: 35px auto 0;
-}
-
-.dica {
-    background-color: #f3f8fd;
-    padding: 25px;
-    border-radius: 10px;
-    border: 1px solid #e3edf6;
-    text-align: left;
-}
-
-.dica h3 {
-    color: #315f89;
-    margin-bottom: 10px;
-}
-
-/* SOBRE */
-
-.sobre {
-    background-color: #edf5fc;
-}
-
-.sobre p {
-    max-width: 750px;
-    margin: 12px auto;
-}
-
-/* REDES SOCIAIS */
-
-.redes {
-    background-color: #ffffff;
-}
-
-.redes a {
-    display: inline-block;
-    color: #347bb5;
-    text-decoration: none;
-    margin: 10px;
-    font-weight: 600;
-}
-
-.redes a:hover {
-    color: #214f7d;
-}
-
-/* LANDING PAGE */
-
-.landing-page {
-    background-color: #eaf3fb;
-    padding: 65px 20px;
-    text-align: center;
-}
-
-.imagem-landing {
-    display: block;
-    width: 100%;
-    max-width: 460px;
-    height: auto;
-    margin: 0 auto 30px;
-    border-radius: 12px;
-}
-
-.landing-page h2 {
-    color: #285982;
-    max-width: 750px;
-    margin: 0 auto 18px;
-    font-size: 30px;
-}
-
-.landing-page h3 {
-    color: #347bb5;
-    margin: 22px 0 10px;
-}
-
-.landing-page p {
-    max-width: 650px;
-    margin: 12px auto;
-}
-
-.landing-page form {
-    background-color: #ffffff;
-    max-width: 480px;
-    margin: 30px auto;
-    padding: 30px;
-    border-radius: 12px;
-    text-align: left;
-    box-shadow: 0 4px 15px rgba(40, 89, 130, 0.07);
-}
-
-.landing-page label {
-    display: block;
-    margin: 12px 0 5px;
-    color: #344054;
-    font-weight: 600;
-}
-
-.landing-page input {
-    width: 100%;
-    padding: 12px;
-    border: 1px solid #d5e0eb;
-    border-radius: 6px;
-    font-size: 15px;
-}
-
-.landing-page input:focus {
-    outline: 2px solid #b7d9f5;
-    border-color: #347bb5;
-}
-
-.landing-page button {
-    width: 100%;
-    background-color: #347bb5;
-    color: #ffffff;
-    border: none;
-    border-radius: 7px;
-    padding: 14px;
+.conteudo-guia h3 {
+    color: #1769aa;
     margin-top: 22px;
-    font-size: 15px;
-    font-weight: 600;
-    cursor: pointer;
 }
 
-.landing-page button:hover {
-    background-color: #245d8d;
+.conteudo-guia li {
+    margin-bottom: 8px;
 }
 
-.landing-final {
-    color: #52677d;
-    font-weight: 600;
-}
+    
 
-/* RODAPÉ */
-
-.rodape {
-    background-color: #244d70;
-    color: #ffffff;
-    text-align: center;
-    padding: 28px 15px;
-}
-
-.rodape p {
-    margin: 5px;
-    font-size: 14px;
-}
-
-/* CELULAR */
-
-@media (max-width: 600px) {
-
-    header {
-        padding: 15px;
-    }
-
-    .menu {
-        gap: 12px 18px;
-    }
-
-    .menu a {
-        font-size: 13px;
-    }
-
-    .hero {
-        padding: 65px 18px;
-    }
-
-    .hero h1 {
-        font-size: 28px;
-    }
-
-    .hero p {
-        font-size: 15px;
-    }
-
-    .secao,
-    .secao-destaque,
-    .sobre,
-    .redes,
-    .seguranca {
-        padding: 50px 18px;
-    }
-
-    .secao h2,
-    .secao-destaque h2,
-    .sobre h2,
-    .redes h2,
-    .seguranca h2 {
-        font-size: 24px;
-    }
-
-    .card-servico {
-        padding: 18px;
-    }
-
-    .landing-page {
-        padding: 45px 18px;
-    }
-
-    .landing-page h2 {
-        font-size: 24px;
-    }
-
-    .landing-page form {
-        padding: 22px;
-    }
-
-}
-
-  
+    
