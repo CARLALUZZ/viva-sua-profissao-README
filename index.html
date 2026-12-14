@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="pt-BR">
 
@@ -5,11 +6,69 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <meta name="description" content="Conheça a carreira de entregador de aplicativos, as oportunidades de trabalho, habilidades necessárias e dicas de segurança.">
+    <meta name="description" content="Conheça a carreira de entregador de aplicativos, oportunidades de trabalho, habilidades e dicas de segurança.">
 
     <title>Carreira de Entregador de Aplicativos</title>
 
     <link rel="stylesheet" href="stile.css">
+
+    <!-- ESTILO DO GUIA DE SEGURANÇA -->
+    <style>
+        .ebook-seguranca {
+            margin-top: 25px;
+        }
+
+        .botao-guia {
+            display: block;
+            background: #1769aa;
+            color: white;
+            padding: 15px;
+            border-radius: 8px;
+            text-align: center;
+            cursor: pointer;
+            font-weight: bold;
+            list-style: none;
+        }
+
+        .botao-guia::-webkit-details-marker {
+            display: none;
+        }
+
+        .botao-guia:hover {
+            background: #104d80;
+        }
+
+        .botao-guia::after {
+            content: " +";
+        }
+
+        .ebook-seguranca[open] .botao-guia::after {
+            content: " −";
+        }
+
+        .conteudo-guia {
+            background: #f4f7fc;
+            padding: 25px;
+            margin-top: 15px;
+            border-radius: 12px;
+            text-align: left;
+            line-height: 1.7;
+        }
+
+        .conteudo-guia h2 {
+            color: #174b80;
+        }
+
+        .conteudo-guia h3 {
+            color: #1769aa;
+            margin-top: 22px;
+        }
+
+        .conteudo-guia li {
+            margin-bottom: 8px;
+        }
+    </style>
+
 </head>
 
 <body>
@@ -243,7 +302,7 @@
 
     </section>
 
-    <!-- E-BOOK -->
+    <!-- E-BOOK COM GUIA INTERATIVO -->
     <section class="secao-destaque" id="ebook">
 
         <h2>Materiais e E-book</h2>
@@ -257,94 +316,105 @@
                 planejamento de rotas e oportunidades de trabalho.
             </p>
 
-            <a href="materiais/guia-entregador.pdf"
-               class="btn" target="_blank">
-
-                Baixar E-book
-
-<!-- GUIA DE SEGURANÇA -->
-<section class="guia-seguranca">
-    <h2>🛡️ Guia de Segurança para Entregadores</h2>
-
-    <p>
-        Trabalhe com mais atenção e proteja sua vida
-        durante as entregas.
-    </p>
-
-    <details>
-        <summary class="botao-seguranca">
-            Acessar Guia de Segurança
-        </summary>
-
-        <div class="conteudo-seguranca">
-            <h3>1. Antes de sair para trabalhar</h3>
             <p>
-                Confira os freios, pneus, iluminação
-                e condições da sua moto.
+                Preparamos um material especial para ajudar
+                você a conhecer melhor essa profissão.
             </p>
 
-            <h3>2. Durante as entregas</h3>
-            <p>
-                Respeite as leis de trânsito, os limites
-                de velocidade e mantenha distância segura.
-            </p>
+            <!-- BOTÃO PARA ABRIR O GUIA -->
+            <details class="ebook-seguranca">
 
-            <h3>3. Segurança pessoal</h3>
-            <p>
-                Evite locais desconhecidos ou perigosos.
-                Compartilhe sua localização com alguém
-                de confiança.
-            </p>
+                <summary class="botao-guia">
+                    ACESSAR GUIA COMPLETO DE SEGURANÇA
+                </summary>
 
-            <h3>4. Cuidados com os pedidos</h3>
-            <p>
-                Confira o endereço e os dados do pedido
-                antes de iniciar a entrega.
-            </p>
+                <div class="conteudo-guia">
 
-            <h3>5. Em caso de emergência</h3>
-            <p>
-                Procure um local seguro e acione os
-                serviços de emergência quando necessário.
-            </p>
-        </div>
-    </details>
-</section>
+                    <h2>🛡️ Guia de Segurança do Entregador</h2>
 
-<style>
-.guia-seguranca {
-    background: #f0f6ff;
-    padding: 25px;
-    border-radius: 12px;
-    margin: 25px 0;
-}
+                    <p>
+                        Sua segurança deve estar sempre em primeiro lugar.
+                        Confira os cuidados essenciais para trabalhar
+                        com entregas por aplicativo.
+                    </p>
 
-.botao-seguranca {
-    background: #1769aa;
-    color: white;
-    padding: 14px;
-    border-radius: 8px;
-    cursor: pointer;
-    text-align: center;
-    font-weight: bold;
-    list-style: none;
-}
+                    <h3>1. Antes de sair para trabalhar</h3>
 
-.botao-seguranca::after {
-    content: " +";
-}
+                    <ul>
+                        <li>Confira os pneus e os freios.</li>
+                        <li>Verifique as luzes e os retrovisores.</li>
+                        <li>Confira o nível do óleo.</li>
+                        <li>Utilize capacete adequado e afivelado.</li>
+                    </ul>
 
-details[open] .botao-seguranca::after {
-    content: " −";
-}
+                    <h3>2. Durante o trajeto</h3>
 
-.conteudo-seguranca {
-    padding: 15px;
-    line-height: 1.6;
-}
-</style>
+                    <ul>
+                        <li>Respeite as leis de trânsito.</li>
+                        <li>Não ultrapasse os limites de velocidade.</li>
+                        <li>Mantenha distância segura dos veículos.</li>
+                        <li>Evite manobras perigosas.</li>
+                    </ul>
 
-            </a>
+                    <h3>3. Cuidados com o celular</h3>
+
+                    <ul>
+                        <li>Nunca utilize o celular enquanto pilota.</li>
+                        <li>Configure o GPS antes de iniciar o trajeto.</li>
+                        <li>Estacione em local seguro para consultar pedidos.</li>
+                    </ul>
+
+                    <h3>4. Segurança pessoal</h3>
+
+                    <ul>
+                        <li>Evite locais desconhecidos e situações de risco.</li>
+                        <li>Compartilhe sua localização com alguém de confiança.</li>
+                        <li>Não reaja a situações de assalto.</li>
+                        <li>Procure locais seguros quando necessário.</li>
+                    </ul>
+
+                    <h3>5. Organização das entregas</h3>
+
+                    <ul>
+                        <li>Confira o endereço antes de sair.</li>
+                        <li>Organize os pedidos corretamente.</li>
+                        <li>Evite pressa e distrações.</li>
+                        <li>Planeje suas rotas.</li>
+                    </ul>
+
+                    <h3>6. Cuide da sua saúde</h3>
+
+                    <ul>
+                        <li>Faça pausas durante o trabalho.</li>
+                        <li>Mantenha-se hidratado.</li>
+                        <li>Evite trabalhar com sono ou cansaço excessivo.</li>
+                        <li>Utilize roupas e equipamentos adequados.</li>
+                    </ul>
+
+                    <h3>7. Em caso de emergência</h3>
+
+                    <p>
+                        Procure um local seguro e acione os serviços
+                        de emergência quando necessário.
+                    </p>
+
+                    <ul>
+                        <li>SAMU: 192</li>
+                        <li>Polícia Militar: 190</li>
+                        <li>Bombeiros: 193</li>
+                    </ul>
+
+                    <h3>Mensagem final</h3>
+
+                    <p>
+                        Trabalhar com entregas é uma oportunidade,
+                        mas sua vida vale mais do que qualquer pedido.
+                        Trabalhe com responsabilidade e segurança!
+                    </p>
+
+                </div>
+
+            </details>
 
         </div>
 
@@ -364,18 +434,15 @@ details[open] .botao-seguranca::after {
         <div class="dicas-seguranca">
 
             <div class="dica">
-
                 <h3>Capacete e proteção</h3>
 
                 <p>
                     Utilize capacete adequado e bem ajustado,
                     além de equipamentos de proteção.
                 </p>
-
             </div>
 
             <div class="dica">
-
                 <h3>Respeite as leis de trânsito</h3>
 
                 <p>
@@ -383,22 +450,18 @@ details[open] .botao-seguranca::after {
                     a sinalização e mantenha distância segura
                     dos outros veículos.
                 </p>
-
             </div>
 
             <div class="dica">
-
                 <h3>Cuide da motocicleta</h3>
 
                 <p>
                     Verifique pneus, freios, luzes, óleo
                     e faça a manutenção regularmente.
                 </p>
-
             </div>
 
             <div class="dica">
-
                 <h3>Evite distrações</h3>
 
                 <p>
@@ -406,32 +469,33 @@ details[open] .botao-seguranca::after {
                     Consulte o GPS somente quando estiver parado
                     em local seguro.
                 </p>
-
             </div>
 
             <div class="dica">
-
                 <h3>Organize suas entregas</h3>
 
                 <p>
                     Planeje seus trajetos e organize os pedidos
                     para evitar pressa e deslocamentos desnecessários.
                 </p>
-
             </div>
 
             <div class="dica">
-
                 <h3>Respeite seus limites</h3>
 
                 <p>
                     Faça pausas para descansar, alimentar-se
                     e manter a atenção durante o trabalho.
                 </p>
-
             </div>
 
         </div>
+
+        <p>
+            <a href="#ebook" class="btn">
+                Acessar o Guia Completo
+            </a>
+        </p>
 
     </section>
 
@@ -553,8 +617,18 @@ details[open] .botao-seguranca::after {
 </html>
 
 
-</body>
-</html>
+
+
+
+
+
+                <
+
+
+
+
+
+
             
 
 
