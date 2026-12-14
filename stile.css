@@ -1,42 +1,93 @@
 
-/* GUIA DE SEGURANÇA DENTRO DO E-BOOK */
+/* =================================
+   GUIA DE SEGURANÇA - E-BOOK
+================================= */
 
 .ebook-seguranca {
     margin-top: 25px;
+    width: 100%;
 }
 
-.ebook-seguranca summary {
+.botao-guia {
     display: block;
-    cursor: pointer;
+    background: #1769aa;
+    color: #ffffff;
+    padding: 15px 20px;
+    border-radius: 8px;
     text-align: center;
+    cursor: pointer;
+    font-weight: bold;
     list-style: none;
+    transition: background 0.3s ease;
 }
 
-.ebook-seguranca summary::-webkit-details-marker {
+.botao-guia::-webkit-details-marker {
     display: none;
 }
+
+.botao-guia::after {
+    content: " +";
+}
+
+.ebook-seguranca[open] .botao-guia::after {
+    content: " −";
+}
+
+.botao-guia:hover {
+    background: #104d80;
+}
+
+/* CONTEÚDO DO GUIA */
 
 .conteudo-guia {
     background: #f4f7fc;
     padding: 25px;
-    margin-top: 20px;
+    margin-top: 15px;
     border-radius: 12px;
     text-align: left;
     line-height: 1.7;
+    border: 1px solid #dce6f2;
 }
 
 .conteudo-guia h2 {
     color: #174b80;
+    margin-bottom: 15px;
 }
 
 .conteudo-guia h3 {
     color: #1769aa;
     margin-top: 22px;
+    margin-bottom: 10px;
+}
+
+.conteudo-guia p {
+    color: #333333;
+    margin-bottom: 12px;
+}
+
+.conteudo-guia ul {
+    padding-left: 22px;
 }
 
 .conteudo-guia li {
     margin-bottom: 8px;
 }
+
+/* AJUSTE PARA CELULAR */
+
+@media (max-width: 600px) {
+
+    .conteudo-guia {
+        padding: 18px;
+    }
+
+    .botao-guia {
+        font-size: 14px;
+        padding: 13px;
+    }
+
+}
+
 
     
 
